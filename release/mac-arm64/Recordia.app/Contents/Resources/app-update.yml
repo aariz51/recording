@@ -1,0 +1,6 @@
+owner: aariz51
+repo: recording
+provider: github
+tagNamePrefix: v
+publishAutoUpdate: true
+updaterCacheDirName: recordia-updater
